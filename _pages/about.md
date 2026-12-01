@@ -13,15 +13,15 @@ I am **Junteng Liu**, a first-year PhD candidate at the HKUST NLP Group, Hong Ko
 
 ## Academic Background
 
-- **Ph.D. in Computer Science** (2024 – Present), Hong Kong University of Science and Technology (HKUST), HKUST NLP Group. Supervisor: Professor Junxian He.
-- **B.Eng.** (2020 – 2024), Shanghai Jiao Tong University (SJTU). Graduated in June 2024. Previously advised by Professor Junxian He during undergraduate studies.
+- **Ph.D. in Computer Science** (2024-Present), Hong Kong University of Science and Technology (HKUST), HKUST NLP Group. Supervisor: Professor Junxian He.
+- **B.Eng.** (2020-2024), Shanghai Jiao Tong University (SJTU). Graduated in June 2024. Previously advised by Professor Junxian He during undergraduate studies.
 - Recipient of the **Zhiyuan Honor Scholarship**, Shanghai Jiao Tong University.
 
 ## Research Experience
 
-- **Research Intern**, MINIMAX (February 2025 – Present)
-- **Research Intern**, Tencent WXG (June 2024 – September 2024). Advisor: Zifei Shan.
-- **Research Intern**, Shanghai AI Lab (June 2023 – December 2023). Advisor: Prof. Yu Cheng.
+- **Research Intern**, MINIMAX (February 2025 - Present)
+- **Research Intern**, Tencent WXG (June 2024 - September 2024). Advisor: Zifei Shan.
+- **Research Intern**, Shanghai AI Lab (June 2023 - December 2023). Advisor: Prof. Yu Cheng.
 
 ## Skills
 
